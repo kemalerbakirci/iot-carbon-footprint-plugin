@@ -63,9 +63,8 @@ Tip: pretty-print or filter with jq:
 ```bash
 python3 cli.py --watts 10 --hours 500 | jq
 ```
-	"runtime_hours": 3.5,
-}
 
+```bash
 print(plugin.transform(record))
 # {
 #   'device_type': 'temperature_sensor',
